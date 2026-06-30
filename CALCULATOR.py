@@ -26,3 +26,5 @@ elif choice == '4':
 print("If you want to perform another operation,please type 'yes' or 'no' to exit")
 if input().lower() == 'yes':
     exec(open(__file__).read())
+else:
+    print("Thank you for using Lokesh Calculator. Goodbye!")
